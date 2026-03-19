@@ -1,4 +1,5 @@
 # GRCm38 Baseline Reference Generation
+> Results can be replicated by running generate_reference_genomes/ see ning generate_reference_genomes/README.md to execute
 
 Builds a personalized haplotype-aware reference genome for the GRCm38 parental (h2/baseline) sample. Takes paired-end WGS reads, calls variants against GRCm38, and produces a custom FASTA.
 
