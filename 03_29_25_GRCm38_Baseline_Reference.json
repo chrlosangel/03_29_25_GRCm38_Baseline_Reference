@@ -1,0 +1,11 @@
+{
+  "condition": "baseline",
+  "genome": "GRCm38",
+  "prefix": "03_29_25_GRCm38_Baseline_Reference",
+  "reference": "/gpfs/commons/home/cangel/g2lab/projects/06_26_24_HaplotypesHiC/Genomes/GRCm38/GRCm38_Mus_musculus.fasta",
+  "type": "PE",
+  "wgs.fastq": [
+    "/gpfs/commons/home/cangel/g2lab/projects/06_26_24_HaplotypesHiC/data/WGS/baseline/parental_GRCm38_h2_baseline_R1.fastq.gz",
+    "/gpfs/commons/home/cangel/g2lab/projects/06_26_24_HaplotypesHiC/data/WGS/baseline/parental_GRCm38_h2_baseline_R2.fastq.gz"
+  ]
+}
